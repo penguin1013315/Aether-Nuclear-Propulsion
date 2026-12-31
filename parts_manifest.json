@@ -1,0 +1,127 @@
+{
+  "mod_name": "Aether Nuclear & Advanced Propulsion",
+  "version": "1.0.0-source",
+  "target_game": "Spaceflight Simulator 1.6",
+  "target_platform": "iOS / mobile",
+  "asset_policy": "All included sprites are original generated artwork. No meshes, textures, or parts were copied from the two reference .pack files.",
+  "parts": [
+    {
+      "id": "Aether_Reactor_Core",
+      "category": "Reactor Module",
+      "mass": "4.8 t",
+      "description": "Compact fission reactor; supplies thermal power to compatible nuclear-thermal engines. Game-only fictional component.",
+      "sprite": "Textures/Aether_Reactor_Core.png"
+    },
+    {
+      "id": "Centrifuge_Enrichment_Unit",
+      "category": "Support Module",
+      "mass": "2.1 t",
+      "description": "Animated-looking centrifuge housing; passive visual support module.",
+      "sprite": "Textures/Centrifuge_Enrichment_Unit.png"
+    },
+    {
+      "id": "Radiator_Large",
+      "category": "Utility",
+      "mass": "0.6 t",
+      "description": "Large deployable-style heat rejection panel.",
+      "sprite": "Textures/Radiator_Large.png"
+    },
+    {
+      "id": "Radiator_Small",
+      "category": "Utility",
+      "mass": "0.25 t",
+      "description": "Compact heat rejection panel.",
+      "sprite": "Textures/Radiator_Small.png"
+    },
+    {
+      "id": "Aether_NTR_1_Helios",
+      "category": "Nuclear Engine",
+      "mass": "3.2 t",
+      "description": "Balanced thermal engine; 180 kN, 920 s vacuum Isp.",
+      "sprite": "Textures/Aether_NTR_1_Helios.png"
+    },
+    {
+      "id": "Aether_NTR_2_Prometheus",
+      "category": "Nuclear Engine",
+      "mass": "6.8 t",
+      "description": "Heavy thermal engine; 420 kN, 850 s vacuum Isp.",
+      "sprite": "Textures/Aether_NTR_2_Prometheus.png"
+    },
+    {
+      "id": "Orion_Pulse_Drive_Light",
+      "category": "Nuclear Engine",
+      "mass": "11 t",
+      "description": "Fictional pulsed-drive game engine; 1,200 kN pulsed, 1,800\u20132,200 s vacuum Isp.",
+      "sprite": "Textures/Orion_Pulse_Drive_Light.png"
+    },
+    {
+      "id": "Gas_Core_NTR_Chimera",
+      "category": "Nuclear Engine",
+      "mass": "4.5 t",
+      "description": "Advanced gas-core concept; 95 kN, 1,450 s vacuum Isp.",
+      "sprite": "Textures/Gas_Core_NTR_Chimera.png"
+    },
+    {
+      "id": "Aether_Hydrolox_RS25_Style",
+      "category": "Chemical / Hybrid Engine",
+      "mass": "3.5 t",
+      "description": "Hydrolox engine; 2,200 kN, 452 s vacuum Isp.",
+      "sprite": "Textures/Aether_Hydrolox_RS25_Style.png"
+    },
+    {
+      "id": "Aether_Methalox_Raptor_Like",
+      "category": "Chemical / Hybrid Engine",
+      "mass": "1.9 t",
+      "description": "Methalox engine; 2,400 kN, 380 s vacuum Isp.",
+      "sprite": "Textures/Aether_Methalox_Raptor_Like.png"
+    },
+    {
+      "id": "Aether_Hypergolic_Storable",
+      "category": "Chemical / Hybrid Engine",
+      "mass": "0.45 t",
+      "description": "Storable propellant engine; 65 kN, 320 s vacuum Isp.",
+      "sprite": "Textures/Aether_Hypergolic_Storable.png"
+    },
+    {
+      "id": "Aether_Solid_Booster_Segment",
+      "category": "Chemical / Hybrid Engine",
+      "mass": "4.2 t",
+      "description": "Solid booster segment; 1,800 kN, 280 s vacuum Isp.",
+      "sprite": "Textures/Aether_Solid_Booster_Segment.png"
+    }
+  ],
+  "engine_stats": {
+    "Aether_NTR_1_Helios": {
+      "thrust": "180 kN",
+      "vacuum_isp": "920 s"
+    },
+    "Aether_NTR_2_Prometheus": {
+      "thrust": "420 kN",
+      "vacuum_isp": "850 s"
+    },
+    "Orion_Pulse_Drive_Light": {
+      "thrust": "1,200 kN pulsed",
+      "vacuum_isp": "1,800\u20132,200 s"
+    },
+    "Gas_Core_NTR_Chimera": {
+      "thrust": "95 kN",
+      "vacuum_isp": "1,450 s"
+    },
+    "Aether_Hydrolox_RS25_Style": {
+      "thrust": "2,200 kN",
+      "vacuum_isp": "452 s"
+    },
+    "Aether_Methalox_Raptor_Like": {
+      "thrust": "2,400 kN",
+      "vacuum_isp": "380 s"
+    },
+    "Aether_Hypergolic_Storable": {
+      "thrust": "65 kN",
+      "vacuum_isp": "320 s"
+    },
+    "Aether_Solid_Booster_Segment": {
+      "thrust": "1,800 kN",
+      "vacuum_isp": "280 s"
+    }
+  }
+}
