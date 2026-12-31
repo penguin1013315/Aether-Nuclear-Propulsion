@@ -1,0 +1,76 @@
+{
+  "displayName": "Aether Nuclear & Advanced Propulsion",
+  "version": "1.0",
+  "author": "Penguin101",
+  "description": "A fictional advanced propulsion and power parts collection for Spaceflight Simulator.",
+  "parts": [
+    {
+      "id": "aether_1",
+      "name": "Aether Reactor Core",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_2",
+      "name": "Centrifuge Enrichment Unit",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_3",
+      "name": "Large Radiator Panel",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_4",
+      "name": "Small Radiator Panel",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_5",
+      "name": "Helios Nuclear Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_6",
+      "name": "Prometheus Nuclear Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_7",
+      "name": "Orion Pulse Drive Light",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_8",
+      "name": "Chimera Gas-Core Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_9",
+      "name": "Hydrolox Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_10",
+      "name": "Methalox Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_11",
+      "name": "Hypergolic Engine",
+      "status": "source-planning-only"
+    },
+    {
+      "id": "aether_12",
+      "name": "Solid Booster",
+      "status": "source-planning-only"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "name": "Aether_SFS_Unity_Import_Kit.zip",
+      "size": 80283,
+      "type": "application/zip"
+    }
+  ],
+  "buildStatus": "SOURCE PACKAGE ONLY \u2014 UNITY ASSETBUNDLES NOT INCLUDED"
+}
